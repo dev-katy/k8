@@ -1,0 +1,10 @@
+namespace: default
+
+resources:
+  - maria.yaml
+
+configMapGenerator:
+  - name:  maria-10-5-init-configmap
+    behavior: merge
+    files:
+      - 0_init_movies_actors.sql=schemas/movie_actors.sq
